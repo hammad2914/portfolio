@@ -217,13 +217,14 @@ const allProjects: ProjectItem[] = [
     details: {
       title: "Vista – 3D Air Quality Map for Lahore",
       overview:
-        "A public air quality app for Lahore. Through the day it collects readings from about 50 low-cost sensors and the government's monitors, removes readings it can't trust, and estimates the air between sensors. The result is drawn as 3D smog over satellite photos of the city, with the AQI for Lahore or any of its 19 areas, a timeline that goes back 7 days and forward into the forecast, and health advice in English and Urdu.",
+        "A public air quality app for Lahore. Through the day it collects readings from about 50 low-cost sensors and the government's monitors. It reads AirGradient's sensors directly, so their numbers are minutes old, and adjusts late sensors using the fresh ones. It removes readings it can't trust and estimates the air between sensors. The result is drawn as 3D smog over satellite photos of the city, with the AQI for Lahore or any of its 19 areas. Each sensor shows its number on the map and opens its last 24 hours. A timeline plays the coming forecast or the past week, and health advice comes in English and Urdu, reviewed by a native reader.",
       impact: [
         "Turns scattered sensor networks into one clear AQI for the city or your own area, instead of a single citywide figure",
         "Alerts people by phone when their area's air turns unhealthy, so they don't have to keep checking; tested end to end on Android",
+        "Cut the delay on AirGradient sensors from 1–3 hours to minutes by reading them directly, with AirGradient's permission; in a 3-day test this roughly halved the typical gap from the settled hourly figure",
         "Roughly halved forecast errors 1 to 12 hours ahead in a backtest, by correcting a broad city-wide forecast with real readings",
         "Shows when the air is usually cleanest, based on the last 7 days of readings, so people can plan time outdoors",
-        "Shows how many sensors are behind each number and how old the readings are, so people know how far to trust it",
+        "Shows how many sensors are behind each number, how old they are, and when late readings were adjusted, so people know how far to trust it",
         "City PM2.5 tracked Punjab EPA's readings closely over 156 hours (r = 0.98), reading about 15% lower",
       ],
       type: "Public Web App",
