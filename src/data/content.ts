@@ -520,7 +520,7 @@ export const contact = {
   sectionHeading: {
     title: "Let's Discuss Your Project",
     subTitle:
-      "Open to full-time roles and freelance projects, remote or Karachi-based. Most of my work is under NDA — happy to walk through the architecture and code on a call. I typically respond within 24 hours.",
+      "Open to full-time roles and freelance projects, remote or on-site in Lahore, Islamabad or Karachi. Most of my work is under NDA — happy to walk through the architecture and code on a call. I typically respond within 24 hours.",
   },
   contactImg: "/images/hammad.png",
   contactInfo: [

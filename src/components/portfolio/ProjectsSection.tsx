@@ -18,6 +18,13 @@ import { SectionHeading } from "./SectionHeading";
  * pj- prefixed: card/row/tile all collide with Bootstrap.
  */
 
+/** Window address bar: the real domain when live, otherwise just the name. */
+function addressLabel(project: ProjectItem) {
+  return project.liveUrl
+    ? new URL(project.liveUrl).hostname
+    : project.title.toLowerCase();
+}
+
 function Badges({ project }: { project: ProjectItem }) {
   return (
     <span className="pj-badges">
@@ -187,7 +194,7 @@ export function ProjectsSection() {
                     <i />
                     <i />
                     <i />
-                    <em>{project.title.toLowerCase().replace(/\s+/g, "")}.app</em>
+                    <em>{addressLabel(project)}</em>
                   </span>
                   <Image
                     src={project.thumbUrl}
@@ -249,9 +256,7 @@ export function ProjectsSection() {
                     <i />
                     <i />
                     <i />
-                    <em>
-                      {active.title.toLowerCase().replace(/\s+/g, "")}.app
-                    </em>
+                    <em>{addressLabel(active)}</em>
                   </span>
                   {(active.modalImages ?? [active.thumbUrl]).map(
                     (src, index) => (
