@@ -262,6 +262,32 @@ const allProjects: ProjectItem[] = [
     },
   },
   {
+    thumbUrl: "/images/repopolis.png",
+    title: "Repopolis",
+    openSource: true,
+    oneLiner:
+      "Type any GitHub username and it builds that profile as a 3D island city you can fly around.",
+    subTitle: "GitHub Profiles as 3D Cities",
+    collageSize: "featured",
+    liveUrl: "https://repopolis.vercel.app",
+    links: [{ label: "View the code", url: "https://github.com/hammad2914/repopolis" }],
+    details: {
+      title: "Repopolis – GitHub Profiles as 3D Cities",
+      overview:
+        "A 3D city built from any public GitHub profile, free and with no login. Each repo is a building, and the more commits it has, the taller it stands; everyday contributions become houses and apartment buildings. A planner works out the blocks, curved streets and coastline from the numbers, so each city gets its own layout. Railways, cargo ports, airports and stadiums have to be earned. Visitors can replay a city growing from the first commit to today, fly to the cities of people a profile follows, compare two profiles, and share a picture. It also turns a single repository into a city, on the site for ten well-known projects or from the command line for your own.",
+      impact: [
+        "Turns a page of green squares into something people can read at a glance: what someone built, how steadily they work, and in which languages",
+        "Runs on weak graphics cards: a frame takes about 29 ms on an old office card, because the detail adjusts to the device",
+        "Reads a whole profile in about 4 to 10 seconds the first time and under half a second after that, by asking GitHub for only the counts it needs and keeping the answer",
+        "Generates the buildings, streets, trains, ships and cars in code, with no 3D models to download",
+        "Checked the city planner against 240 made-up profiles of different sizes, with no overlapping buildings or landmarks",
+      ],
+      type: "Open-Source Web App",
+      technologies: "TypeScript, Three.js, WebGL, Vite, GitHub GraphQL API, GitHub Actions",
+      platform: "Web, command line",
+    },
+  },
+  {
     thumbUrl: "/images/inked.png",
     title: "Inked",
     openSource: true,
@@ -310,30 +336,6 @@ const allProjects: ProjectItem[] = [
       ],
       type: "Full-Stack Web App",
       technologies: "React, Vite, Express, Prisma, PostgreSQL, OSRM, Nominatim",
-      platform: "Web",
-    },
-  },
-  {
-    thumbUrl: "/images/saraya.png",
-    title: "Saraya",
-    openSource: true,
-    oneLiner:
-      "A luxury Dubai real-estate concept with an interactive map, calculators and a property marketplace.",
-    subTitle: "Real-Estate Design Concept",
-    collageSize: "featured",
-    liveUrl: "https://saraya-lac.vercel.app",
-    links: [{ label: "View the code", url: "https://github.com/hammad2914/saraya" }],
-    details: {
-      title: "Saraya – Real-Estate Design Concept",
-      overview:
-        "A front-end design concept, not a client project. It takes a buyer from a scroll-driven view of Dubai through to booking a viewing, with a live price map, an area finder ranked by commute, a buying-cost calculator, a sale estimate from comparable listings, and a filterable marketplace with a page for each home. Listings, agents and prices are examples. The opening sequence is modelled on the LUXHABITAT site and rebuilt in my own code; photos are from Unsplash and the hero view was generated with Gemini.",
-      impact: [
-        "Replaces brochure text with working tools: a price map, an area finder and a buying-cost calculator",
-        "Lets a buyer compare areas and costs and book a viewing in one place",
-        "Makes any property search shareable by link, on desktop and phone",
-      ],
-      type: "Front-End Design Concept",
-      technologies: "Next.js, React, TypeScript, Tailwind CSS, GSAP, MapLibre",
       platform: "Web",
     },
   },
