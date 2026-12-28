@@ -366,9 +366,9 @@ export const services = {
     },
     {
       imgUrl: "/images/service-05.jpg",
-      title: "Mobile App Development",
+      title: "Installable Web Apps",
       subTitle:
-        "Ship cross-platform iOS and Android apps with React Native. Polished UI, secure API integration, real-time sync, and Node.js backends — from booking apps to full-featured mobile products.",
+        "Build web apps that install on a phone with no app store download, and keep working on weak connections by saving work and sending it when the network returns.",
       icon: "bi:phone",
     },
     {
@@ -409,7 +409,6 @@ export const skills = {
       items: [
         { name: "React.js", icon: "logos:react" },
         { name: "Next.js", icon: "logos:nextjs-icon" },
-        { name: "React Native", icon: "logos:react" },
         { name: "TypeScript", icon: "logos:typescript-icon" },
         { name: "JavaScript (ES6+)", icon: "logos:javascript" },
         { name: "Redux", icon: "logos:redux" },
@@ -448,7 +447,6 @@ export const skills = {
       title: "DevOps & Tools",
       items: [
         { name: "Docker", icon: "logos:docker-icon" },
-        { name: "Redis", icon: "logos:redis" },
         { name: "CI/CD", icon: "mdi:pipe" },
         { name: "Git", icon: "logos:git-icon" },
         { name: "GitHub", icon: "mdi:github" },
@@ -475,13 +473,13 @@ export const experience = {
         "Ship full-stack features across 7+ enterprise systems for international clients in supply-chain and quality inspection, working from React/Next.js frontends through to Node.js/NestJS backend APIs.<br><br>Design scalable backend APIs with NestJS and Prisma ORM — authentication, RBAC, and multi-module business logic. Migrated 3 legacy VB.NET systems to React + Node.js + PostgreSQL, cutting UI load times by 40%. Built Excel Genie, a reporting engine reused across 10+ modules, and reusable React component libraries and NestJS service patterns that cut per-module development time by 30%. Independently ship production endpoints and Docker-based services through CI/CD.",
     },
     {
-      designation: "Full Stack Developer",
-      company: "Consulting Service International Ltd",
+      designation: "Partner Project",
+      company: "Consulting Service International, Hong Kong",
       duration: "JUN 2025 – FEB 2026",
-      jobType: "Remote",
-      companyTitle: "My Role & Responsibilities",
+      jobType: "Through ITG",
+      companyTitle: "What I Built",
       companyDescription:
-        "Built client websites and web portals in React.js and Next.js, working remotely from requirements through to deployment.<br><br>Delivered Law into Action, a live subscription platform where member businesses see the regulations that apply to them, with HS-code classification across the UN Comtrade dataset and an API clients pull into their own systems.",
+        "Built client websites and web portals in React.js and Next.js, from requirements through to deployment.<br><br>Delivered Law into Action, a live subscription platform where member businesses see the regulations that apply to them, with HS-code classification across the UN Comtrade dataset and an API clients pull into their own systems.",
     },
   ],
 };
@@ -495,21 +493,18 @@ export const education = {
     {
       title: "BS Software Engineering",
       institution: "Virtual University of Pakistan",
-      duration: "OCT 2023 – PRESENT (EXPECTED OCT 2027)",
       type: "Degree",
       icon: "mdi:school-outline",
     },
     {
-      title: "MERN Stack Development",
-      institution: "Jawan Pakistan",
-      duration: "JAN – JUN 2023",
+      title: "Agentic AI & FDE (in progress)",
+      institution: "Saylani Mass IT Training (SMIT)",
       type: "Certification",
       icon: "mdi:certificate-outline",
     },
     {
-      title: "Frontend Development",
+      title: "MERN Stack & Frontend Development",
       institution: "Jawan Pakistan",
-      duration: "JUN – DEC 2022",
       type: "Certification",
       icon: "mdi:certificate-outline",
     },

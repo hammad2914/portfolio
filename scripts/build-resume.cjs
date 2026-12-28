@@ -34,16 +34,16 @@ const C = {
     { icon: "pin", label: "Karachi, Pakistan" },
     { icon: "phone", label: "+92 349 187 2526", href: "tel:+923491872526" },
     { icon: "mail", label: "ch.hammad2914@gmail.com", href: "mailto:ch.hammad2914@gmail.com" },
-    { icon: "linkedin", label: "LinkedIn", href: "https://linkedin.com/in/hammad-ali-1a4631255" },
-    { icon: "github", label: "GitHub", href: "https://github.com/hammad2914" },
-    { icon: "globe", label: "Portfolio", href: "https://hammad-ali-dev.vercel.app" },
+    { icon: "linkedin", label: "linkedin.com/in/hammad-ali-1a4631255", href: "https://linkedin.com/in/hammad-ali-1a4631255" },
+    { icon: "github", label: "github.com/hammad2914", href: "https://github.com/hammad2914" },
+    { icon: "globe", label: "hammad-ali-dev.vercel.app", href: "https://hammad-ali-dev.vercel.app" },
   ],
 
   summary:
-    "Full Stack Software Engineer with 3+ years of experience building enterprise ERP, SaaS and " +
-    "supply-chain platforms. Proficient in **React**, **Next.js**, **TypeScript**, **Node.js** and " +
-    "**NestJS**, with PostgreSQL and SQL Server on the backend. Delivered 7+ production systems end " +
-    "to end, built AI document extraction that cut processing time by 70%, and mentor junior developers.",
+    "Full Stack Software Engineer with 3.5+ years of experience building ERP, SaaS and supply-chain " +
+    "platforms in **React**, **Next.js**, **TypeScript**, **Node.js** and **NestJS**, with PostgreSQL and " +
+    "SQL Server. Delivered 7+ production systems, including an ERP used by 100+ people and an AI feature " +
+    "that cut purchase order processing time by 70%. Lead developer in a team of 4 and mentor to junior developers.",
 
   roles: [
     {
@@ -51,24 +51,23 @@ const C = {
       title: "Software Engineer",
       dates: "May 2023 - Present",
       bullets: [
-        "Own end-to-end delivery across **7+ enterprise systems** for supply-chain and quality-inspection clients, from React/Next.js frontends to Node.js/NestJS APIs.",
-        "Design backend APIs in NestJS and Prisma ORM covering authentication, role-based access control and multi-module business logic.",
+        "Deliver **7+ enterprise systems** for supply-chain and quality-inspection clients, from React/Next.js frontends to Node.js/NestJS APIs.",
+        "Design backend APIs in NestJS and Prisma covering authentication, role-based access control and business logic.",
         "Migrated **3 legacy VB.NET systems** to React, Node.js and PostgreSQL, cutting UI load times by **40%**.",
-        "Built Excel Genie, a reporting engine reused across **10+ ERP modules** in place of per-module reporting code.",
-        "Created reusable React component libraries and NestJS service patterns, cutting per-module development time by **30%**.",
-        "Run code reviews across the team before work is merged.",
-        "Ship Docker-based services through CI/CD and resolve production issues across frontend, API and database layers.",
-        "Mentor **4 junior developers** and own requirements analysis, estimation and planning with business stakeholders.",
+        "Built Excel Genie, a reporting engine reused across **10+ ERP modules**.",
+        "Created reusable React components and NestJS service patterns, cutting development time per module by **30%**.",
+        "Ship Docker-based services through CI/CD and resolve production issues across frontend, API and database.",
+        "Mentor **4 junior developers**, review the team's code, and gather requirements and estimate work with stakeholders.",
       ],
-    },
-    {
-      org: "Consulting Service International Ltd",
-      title: "Full Stack Developer (Remote)",
-      dates: "Jun 2025 - Feb 2026",
-      bullets: [
-        "Built client websites and web portals in React and Next.js, working remotely from requirements through to deployment.",
-        "Delivered Law into Action, a live subscription regulations platform, across the full stack (see Projects).",
-      ],
+      // work done through this employer for a partner, not a separate job
+      partner: {
+        title: "Partner project: Consulting Service International, Hong Kong",
+        dates: "Jun 2025 - Feb 2026",
+        bullets: [
+          "Built client websites and web portals in React and Next.js, from requirements to deployment.",
+          "Delivered Law into Action, a live subscription platform, across the full stack (see Projects).",
+        ],
+      },
     },
   ],
 
@@ -78,22 +77,22 @@ const C = {
       sub: "AI-Powered Apparel Sourcing & Export ERP",
       stack: "React, NestJS, PostgreSQL, WebSockets, OpenAI, AG Grid",
       bullets: [
-        "Built an ERP that takes apparel orders from booking and purchase order through planning, approvals, shipment, invoicing and payment, across **8 modules**, **100+ users** and 7+ permission roles.",
-        "Built bulk AI extraction of purchase orders from PDF and Excel files, with review before commit, cutting processing time by **~70%** and overall order processing time by **at least 40%**.",
-        "Added a vendor portal with a document hub, invoice and packing list creation in multiple formats, and debit notes, replacing scattered emailed files.",
-        "Engineered AG Grid interfaces over **50,000+ row datasets** with no UI lag, and dashboards that update live over WebSockets.",
+        "Built an ERP that follows an order from purchase order through approvals, shipment, invoicing and payment, across **8 modules**, **100+ users** and 7+ permission roles.",
+        "Built an AI feature that reads purchase orders from PDF and Excel files, with staff review before saving, cutting processing time by **~70%**.",
+        "Built data tables that handle **50,000+ rows** without lag, and dashboards that update live over WebSockets.",
+        "Added a vendor portal for documents, invoices and packing lists, replacing scattered emailed files.",
       ],
     },
     {
       name: "Okulium",
-      sub: "AI-Powered School Management SaaS (Own Product)",
-      stack: "React, NestJS, Prisma, PostgreSQL, Turborepo, PWA, Gemini",
+      sub: "School Management SaaS (Own Product)",
+      stack: "React, NestJS, Prisma, PostgreSQL, Gemini",
       url: "okulium.pk",
       bullets: [
-        "Lead developer in a team of 4 on a multi-tenant SaaS for single schools and multi-branch groups, covering QR attendance, exams and report cards, fees, timetables, staff HR and payroll.",
-        "Modeled tenancy as school groups containing branches, so records scope to a branch while group administrators see across every branch.",
-        "Fed staff attendance and leave directly into monthly payroll, and kept a full audit trail for attendance edits and exam result disputes.",
-        "Built the parent app as an installable PWA, so parents get updates with no app store download.",
+        "Lead developer in a **team of 4** on a multi-tenant SaaS covering QR attendance, exams, fees, timetables, HR and payroll.",
+        "Designed the data model so each branch sees only its own records, while group administrators see every branch.",
+        "Connected staff attendance and leave to monthly payroll, with an audit trail for attendance and exam result changes.",
+        "Built the parent app as an installable web app, so parents need no app store download.",
       ],
     },
     {
@@ -101,31 +100,30 @@ const C = {
       sub: "Apparel Quality Inspection Platform",
       stack: "React, Material UI, ApexCharts, React PDF",
       bullets: [
-        "Built inspection workflows from booking to signed report: pre-production meetings, line and product checks, mid-production checks and final random inspections.",
-        "Enabled inspections on weak factory networks: work is saved step by step and sent automatically when the connection returns, with no duplicate records.",
-        "Replaced typed-up reports with automatically generated, signed PDF reports, and built customer, supplier and internal KPI dashboards.",
-        "Modeled the reporting hierarchy for **50+ inspectors** through their managers and department head, including finance sign-off on conveyance claims.",
+        "Built inspection workflows from booking to signed PDF report, used by **50+ inspectors**.",
+        "Made inspections work on weak factory networks: work is saved step by step and sent when the connection returns, with no duplicate records.",
+        "Built KPI dashboards for customers, suppliers and internal teams.",
       ],
     },
     {
       name: "Law into Action",
-      sub: "Global Regulations Compliance Platform",
-      stack: "React, TypeScript, Express, Prisma, PostgreSQL",
+      sub: "Regulations Platform",
+      stack: "React, Express, Prisma, PostgreSQL",
       url: "lawintoaction.com",
       bullets: [
-        "Built a live subscription platform showing businesses which regulations apply to them, with obligations, key dates, penalties and source documents in English and German.",
-        "Added HS code lookup across the **10,300-entry** UN Comtrade classification, a CBAM carbon cost calculator, and an API that lets clients pull regulation data into their own systems.",
-        "Built Stripe subscription plans with per-plan AI token allowances, an AI assistant, and weekly newsletters drafted by AI and reviewed before publishing.",
+        "Built a live subscription platform, in English and German, that shows businesses which regulations apply to them.",
+        "Built Stripe subscription plans, an AI assistant with usage limits per plan, and an API clients use to pull data into their own systems.",
+        "Added product code search across **10,300 entries** and a carbon cost calculator.",
       ],
     },
   ],
 
   skills: [
     ["Languages", "JavaScript, TypeScript, C#, SQL, HTML5, CSS3"],
-    ["Frameworks", "React, Next.js, Node.js, NestJS, Express, .NET Core Web API, React Native, Tailwind CSS"],
+    ["Frameworks", "React, Next.js, Node.js, NestJS, Express, .NET Core Web API, Tailwind CSS"],
     ["Libraries", "Redux, Zustand, Prisma ORM, AG Grid, Socket.io"],
-    ["Databases", "PostgreSQL, Microsoft SQL Server, MongoDB, Redis"],
-    ["AI & Automation", "OpenAI API, Gemini, agentic AI, Claude Code, document extraction pipelines"],
+    ["Databases", "PostgreSQL, Microsoft SQL Server, MongoDB"],
+    ["AI & Automation", "OpenAI API, Gemini, AI document extraction, Claude Code"],
     ["Tools", "Docker, CI/CD, Git, GitHub, Vercel"],
   ],
 
@@ -133,20 +131,20 @@ const C = {
     {
       school: "Virtual University of Pakistan",
       degree: "Bachelor of Science in Software Engineering",
-      dates: "Oct 2023 - Present (Expected Oct 2027)",
+      dates: "",
     },
   ],
 
   certifications: [
     {
-      name: "Agentic AI & FDE",
-      detail: "Saylani Mass IT Training (SMIT) - 6-month program, in progress",
-      dates: "Aug 2026 - Jan 2027",
+      name: "Agentic AI & FDE (in progress)",
+      detail: "Saylani Mass IT Training (SMIT)",
+      dates: "",
     },
     {
       name: "MERN Stack & Frontend Development",
       detail: "Jawan Pakistan",
-      dates: "Jun 2022 - Jun 2023",
+      dates: "",
     },
   ],
 };
@@ -183,13 +181,16 @@ const bullets = (list) =>
 function build(variant = "karachi") {
   const { location } = VARIANTS[variant] || VARIANTS.karachi;
 
-  const contact = C.contacts
+  // two tidy lines: location, phone and email, then the three links
+  const contactLine = (list) => list
     .map((c) => {
       const label = c.icon === "pin" ? location : c.label;
       const inner = `${icon(c.icon)}<span>${esc(label)}</span>`;
       return c.href ? `<a href="${esc(c.href)}">${inner}</a>` : `<span class="ci">${inner}</span>`;
     })
     .join(`<span class="sep">|</span>`);
+  const contact =
+    contactLine(C.contacts.slice(0, 3)) + `<span class="brk"></span>` + contactLine(C.contacts.slice(3));
 
   const roles = C.roles
     .map(
@@ -197,7 +198,13 @@ function build(variant = "karachi") {
 <div class="entry">
   <div class="row"><span class="title">${esc(r.title)}</span><span class="dates">${esc(r.dates)}</span></div>
   <div class="org">${esc(r.org)}</div>
-  ${bullets(r.bullets)}
+  ${bullets(r.bullets)}${
+        r.partner
+          ? `
+  <div class="row partner"><span>${esc(r.partner.title)}</span><span class="dates">${esc(r.partner.dates)}</span></div>
+  ${bullets(r.partner.bullets)}`
+          : ""
+      }
 </div>`,
     )
     .join("");
@@ -205,7 +212,7 @@ function build(variant = "karachi") {
   const projects = C.projects
     .map(
       (p) => `
-<div class="entry">
+<div class="entry project">
   <div class="row">
     <span><span class="pname">${esc(p.name)}</span> <span class="psub">- ${esc(p.sub)}</span> <span class="pstack">| ${esc(p.stack)}</span></span>${
       p.url
@@ -282,10 +289,14 @@ function build(variant = "karachi") {
     border-bottom: 0.8pt solid #333;
   }
 
-  .entry { margin: 0 0 6pt 11pt; break-inside: avoid; }
+  .entry { margin: 0 0 6pt 11pt; }
+  .row { break-inside: avoid; break-after: avoid; }
+  .entry.project { break-inside: avoid; }
+  .brk { flex-basis: 100%; height: 0; }
   .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
   .title, .pname { font-weight: 700; }
   .org { margin-top: 0.5pt; }
+  .partner { margin-top: 4pt; font-style: italic; }
   .dates { white-space: nowrap; }
   .psub { font-weight: 400; }
   .pstack { font-style: italic; color: #1f497d; }
@@ -293,8 +304,8 @@ function build(variant = "karachi") {
   .plink svg { width: 8pt; height: 8pt; }
 
   ul { list-style: none; margin: 2pt 0 0 15pt; }
-  li { position: relative; padding-left: 10pt; margin-bottom: 1.5pt; }
-  li::before { content: "\\2022"; position: absolute; left: 0; }
+  li { padding-left: 10pt; text-indent: -10pt; margin-bottom: 1.5pt; break-inside: avoid; }
+  li::before { content: "\\2022"; display: inline-block; width: 10pt; text-indent: 0; }
 
   .skills { margin-left: 11pt; }
   .skills div { margin-bottom: 2pt; }

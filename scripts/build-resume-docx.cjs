@@ -125,6 +125,10 @@ for (const r of C.roles) {
   titled(run(r.title, { b: true }), r.dates);
   body.push(para(run(r.org), { after: 40 }));
   r.bullets.forEach(bullet);
+  if (r.partner) {
+    titled(run(r.partner.title, { i: true }), r.partner.dates);
+    r.partner.bullets.forEach(bullet);
+  }
 }
 
 heading("Projects");

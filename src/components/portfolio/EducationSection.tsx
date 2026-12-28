@@ -28,7 +28,6 @@ export function EducationSection() {
                 <span className="education-box__type">{item.type}</span>
                 <h5>{item.title}</h5>
                 <p className="education-box__institution">{item.institution}</p>
-                <p className="education-box__duration">{item.duration}</p>
               </div>
             </div>
           ))}
